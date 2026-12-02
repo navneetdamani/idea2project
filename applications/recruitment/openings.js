@@ -3,7 +3,7 @@ const currentOpenings = [
   {
     "id": "I2P-20261130-01",
     "title": "SAP Cash & Banking Consultant",
-    "published": "30 Nov 2026",
+    "published": "1 Dec 2026",
     "experience": "Calibration: 5-8 years; posting title: 3-8 years; final eligibility to be confirmed",
     "location": "Hyderabad; hybrid",
     "summary": "Deliver SAP Cash Management, Banking and TRM implementation design, configuration and testing.",
@@ -20,7 +20,7 @@ const currentOpenings = [
   {
     "id": "I2P-20261130-02",
     "title": "Ataccama ONE Data Quality Consultant",
-    "published": "30 Nov 2026",
+    "published": "1 Dec 2026",
     "experience": "3-8 years stated in posting title",
     "location": "Location, work arrangement and shift to be confirmed",
     "summary": "Design and operate Ataccama ONE data quality profiling, automated rules, monitoring and stewardship reporting.",
@@ -37,7 +37,7 @@ const currentOpenings = [
   {
     "id": "I2P-20261130-03",
     "title": "SAP ABAP HR Consultant",
-    "published": "30 Nov 2026",
+    "published": "1 Dec 2026",
     "experience": "Detailed JD: minimum 3+ years hands-on ABAP HR; header experience is corrupted and requires confirmation",
     "location": "Eligible cities to be confirmed; hybrid",
     "summary": "Develop ABAP HR RICEF, custom infotypes and employee data replication between SuccessFactors and payroll systems.",
@@ -54,7 +54,7 @@ const currentOpenings = [
   {
     "id": "I2P-20261125-01",
     "title": "SAP TRM Senior Consultant - FX & Hedge Management",
-    "published": "30 Nov 2026",
+    "published": "1 Dec 2026",
     "experience": "5-8 years in latest calibration",
     "location": "Location to be confirmed; hybrid",
     "summary": "Configure and support SAP Treasury foreign exchange, hedge accounting, exposure management and treasury transactions.",
@@ -71,7 +71,7 @@ const currentOpenings = [
   {
     "id": "I2P-20261125-02",
     "title": "SAP Treasury Senior Consultant - TRM & In-House Cash",
-    "published": "30 Nov 2026",
+    "published": "1 Dec 2026",
     "experience": "Latest posting: 8+ years; earlier calibration: 7+ years; final eligibility to be confirmed",
     "location": "Hyderabad; hybrid",
     "summary": "Provide SAP Treasury, Cash Management and In-House Cash production support, incident resolution and system maintenance.",
