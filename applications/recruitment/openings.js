@@ -3,7 +3,7 @@ const currentOpenings = [
   {
     "id": "I2P-20261130-01",
     "title": "SAP Cash & Banking Consultant",
-    "published": "1 Dec 2026",
+    "published": "2 Dec 2026",
     "experience": "Calibration: 5-8 years; posting title: 3-8 years; final eligibility to be confirmed",
     "location": "Hyderabad; hybrid",
     "summary": "Deliver SAP Cash Management, Banking and TRM implementation design, configuration and testing.",
@@ -20,7 +20,7 @@ const currentOpenings = [
   {
     "id": "I2P-20261130-02",
     "title": "Ataccama ONE Data Quality Consultant",
-    "published": "1 Dec 2026",
+    "published": "2 Dec 2026",
     "experience": "3-8 years stated in posting title",
     "location": "Location, work arrangement and shift to be confirmed",
     "summary": "Design and operate Ataccama ONE data quality profiling, automated rules, monitoring and stewardship reporting.",
@@ -37,7 +37,7 @@ const currentOpenings = [
   {
     "id": "I2P-20261130-03",
     "title": "SAP ABAP HR Consultant",
-    "published": "1 Dec 2026",
+    "published": "2 Dec 2026",
     "experience": "Detailed JD: minimum 3+ years hands-on ABAP HR; header experience is corrupted and requires confirmation",
     "location": "Eligible cities to be confirmed; hybrid",
     "summary": "Develop ABAP HR RICEF, custom infotypes and employee data replication between SuccessFactors and payroll systems.",
@@ -54,7 +54,7 @@ const currentOpenings = [
   {
     "id": "I2P-20261125-01",
     "title": "SAP TRM Senior Consultant - FX & Hedge Management",
-    "published": "1 Dec 2026",
+    "published": "2 Dec 2026",
     "experience": "5-8 years in latest calibration",
     "location": "Location to be confirmed; hybrid",
     "summary": "Configure and support SAP Treasury foreign exchange, hedge accounting, exposure management and treasury transactions.",
@@ -71,7 +71,7 @@ const currentOpenings = [
   {
     "id": "I2P-20261125-02",
     "title": "SAP Treasury Senior Consultant - TRM & In-House Cash",
-    "published": "1 Dec 2026",
+    "published": "2 Dec 2026",
     "experience": "Latest posting: 8+ years; earlier calibration: 7+ years; final eligibility to be confirmed",
     "location": "Hyderabad; hybrid",
     "summary": "Provide SAP Treasury, Cash Management and In-House Cash production support, incident resolution and system maintenance.",
@@ -203,23 +203,6 @@ const currentOpenings = [
       "Full-lifecycle implementations"
     ],
     "detail": "One Senior Consultant opening. At least 2-3 full-lifecycle SAP ECC HCM implementations and strong Benefits configuration are required. Configure health, insurance, savings, flexible-spending and stock-purchase plans; eligibility, costs, contributions, adjustment reasons, enrolment and life events. Integrate with Payroll, Personnel Administration, Organizational Management and Time Management. Support migration mapping / cleansing / validation using LSMW, BDC or similar tools, external carrier interfaces, functional specifications with ABAP teams, unit / integration / UAT, cutover and hypercare. Strong stakeholder communication and a bachelor's degree in HR, Information Systems, Business or a related field are requested. SAP HCM certification, country-specific benefits, SuccessFactors / S/4HANA HCM / cloud migration, ABAP debugging and HR reporting are preferred additions. Stated shift: 11 a.m.-8 p.m.; timezone, hybrid office cadence, interview process and engagement terms require confirmation."
-  },
-  {
-    "id": "I2P-20261117-01",
-    "title": "SAP PaPM Consultant",
-    "published": "17 Nov 2026",
-    "experience": "6+ years overall; 3+ years hands-on SAP PaPM",
-    "location": "Hyderabad, Bengaluru, Chennai or Pune; hybrid",
-    "summary": "Design and implement SAP Profitability and Performance Management solutions for finance and analytics, including cost allocation and driver-based costing.",
-    "skills": [
-      "SAP PaPM",
-      "End-to-end implementation",
-      "Finance / analytics",
-      "Cost allocation",
-      "Driver-based costing",
-      "Calculation logic"
-    ],
-    "detail": "One opening. At least one end-to-end SAP PaPM implementation is required, with a finance background and experience in PaPM finance and/or analytics use cases. Build calculation logic, design PaPM modules and apply allocation rules, cost allocation, driver-based costing and performance analysis. Strong communication, client and stakeholder interaction and cross-functional coordination are required. SAP Finance, SAP HANA, SAP FPSL, insurance industry exposure and finance-related analytical models are useful additions. Two virtual interview rounds. Stated shift: noon-9 p.m. IST. Hybrid office cadence and final engagement terms require confirmation."
   }
 ];
 
