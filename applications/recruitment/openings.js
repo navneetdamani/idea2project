@@ -171,38 +171,293 @@ const currentOpenings = [
     "detail": "One of two SAP Treasury Functional Consultant positions, with a distinct Treasury and Risk Management upgrade track. Support configuration and remediation of upgrade-related changes across money market, foreign exchange, investments, derivatives, treasury master data, transaction lifecycle, validation, settlements, confirmations and accounting. Two interview rounds followed by a client interaction. The project is currently expected to run through November 2027; duration is not guaranteed. Hybrid office cadence, shift, engagement terms and the exact experience-band allocation require confirmation."
   },
   {
-    "id": "I2P-20261118-01",
-    "title": "SAP GTS Consultant - Risk, Preference & Intrastat",
-    "published": "18 Nov 2026",
-    "experience": "Relevant SAP GTS experience required; experience band to be confirmed",
-    "location": "Location and work arrangement to be confirmed",
-    "summary": "Support SAP Global Trade Services risk and preference management, Electronic Compliance Reporting and Intrastat reporting.",
+    "id": "I2P-20261202-01",
+    "title": "Moogsoft Monitoring & AIOps Consultant",
+    "experience": "Recruiter calibration: 8-10 relevant years; attached JD: 3+ years; final eligibility to be confirmed",
+    "location": "Hyderabad / Bengaluru / Pune / Chennai",
+    "summary": "Administer monitoring and AIOps platforms, correlate events, integrate ITSM tools and automate incident workflows.",
     "skills": [
-      "SAP GTS",
-      "Preference / FTA processing",
-      "Preferential origin / LTSDs",
-      "Restitution handling",
-      "Letters of credit",
-      "ECR / Intrastat"
+      "Moogsoft",
+      "LogicMonitor / Cloudsoft / Splunk",
+      "Event correlation / alert tuning",
+      "REST APIs / JSON / webhooks",
+      "ITSM integrations / ServiceNow",
+      "Operational dashboards / incident automation"
     ],
-    "detail": "Urgent contract-to-hire requirement. The latest request specifically emphasizes Risk / Preference Management and Intrastat reporting: free-trade agreements, product preferential origin and long-term supplier declarations; export refunds / agricultural restitution claims; letters of credit for international sales and purchases; EU goods-movement Intrastat declarations and electronic statutory trade / tax reporting. Final experience eligibility, location, work mode, shift, position count and interview process were not supplied and require confirmation. Screening and final submission requirements will be coordinated by the recruitment team."
+    "detail": "One opening. Latest recruiter request resumes sourcing and specifically requires Moogsoft experience, LogicMonitor, Cloudsoft, Splunk and good communication. Administer event ingestion, correlation rules, Cookbooks, Recipes and TeamRooms; integrate monitoring with ITSM, tune thresholds, troubleshoot APIs and ticket creation, support upgrades and maintain runbooks and operational dashboards. The attachment requests a relevant degree or equivalent experience and describes 3+ years with Moogsoft or a comparable AIOps platform; the latest calibration instead specifies 8-10 relevant years, so final eligibility must be confirmed. Two virtual interview rounds. Current daytime schedule is 2-11 p.m. with five office days; night-shift days are 10 p.m.-7 a.m. working from home. Hybrid work is planned after go-live. Shift timezone and final attendance arrangements require confirmation.",
+    "published": "3 Dec 2026"
   },
   {
-    "id": "I2P-20261118-02",
-    "title": "SAP ECC Benefits Senior Consultant",
-    "published": "18 Nov 2026",
-    "experience": "7+ years SAP HCM, including 5+ years SAP ECC Benefits",
-    "location": "Hyderabad, Bengaluru, Pune, Mumbai, Kolkata, Chennai or Gurugram; hybrid",
-    "summary": "Lead SAP ECC Benefits requirements, configuration, integration and implementation through testing, cutover and hypercare.",
+    "id": "I2P-20261202-02",
+    "title": "WorkForce Software Time Consultant",
+    "experience": "Latest header: 6-9 years; title: 4-6 years; body: 3-7 years and 3+ relevant; final eligibility to be confirmed",
+    "location": "Hyderabad only; hybrid",
+    "summary": "Configure and support WorkForce Software time, attendance, scheduling, absence and payroll integrations.",
     "skills": [
-      "SAP ECC Benefits",
-      "Benefits Administration",
-      "Payroll / PA / OM integration",
-      "LSMW / BDC",
-      "Functional specifications",
-      "Full-lifecycle implementations"
+      "WorkForce Software / Time & Attendance",
+      "Policy / pay-code / accrual configuration",
+      "Advanced Excel",
+      "SQL / JavaScript",
+      "HRIS / payroll integrations",
+      "Data validation / UAT / troubleshooting"
     ],
-    "detail": "One Senior Consultant opening. At least 2-3 full-lifecycle SAP ECC HCM implementations and strong Benefits configuration are required. Configure health, insurance, savings, flexible-spending and stock-purchase plans; eligibility, costs, contributions, adjustment reasons, enrolment and life events. Integrate with Payroll, Personnel Administration, Organizational Management and Time Management. Support migration mapping / cleansing / validation using LSMW, BDC or similar tools, external carrier interfaces, functional specifications with ABAP teams, unit / integration / UAT, cutover and hypercare. Strong stakeholder communication and a bachelor's degree in HR, Information Systems, Business or a related field are requested. SAP HCM certification, country-specific benefits, SuccessFactors / S/4HANA HCM / cloud migration, ABAP debugging and HR reporting are preferred additions. Stated shift: 11 a.m.-8 p.m.; timezone, hybrid office cadence, interview process and engagement terms require confirmation."
+    "detail": "Configure profiles, pay codes and mappings, accruals, premiums, transaction policies, basic scheduling and roles. Support absence compliance, advanced scheduling, workforce analytics, employee self-service, timekeeping, overtime rules and payroll-related data. Gather requirements, map processes and data, prepare functional specifications and UAT cases, troubleshoot production and interface issues and coordinate with HR, payroll and IT. Advanced Excel is essential; SQL is highly valuable. APIs, file interfaces and ETL concepts are in scope. PT102/PT103 certification is preferred, as are HR service-delivery and transformation experience. The updated JD header says 6-9 years, its posting title says 4-6 years, and its body says 3-7 years with 3+ relevant years; final eligibility requires confirmation. One Senior Consultant opening in Hyderabad only. Shift: 2-11 p.m. IST; hybrid attendance cadence and final conversion terms require confirmation. The latest JD adds premiums, exceptions, schedules, end-of-period imports/exports, SSO, accruals, labour distribution layouts, complex requests and client handling. Reports are explicitly not mandatory.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261202-03",
+    "title": "OpenText Extended ECM for SAP SuccessFactors Senior Consultant",
+    "experience": "7-9 years overall IT, including 3-4 years hands-on OpenText xECM for SuccessFactors",
+    "location": "Eligible office cities to be confirmed; hybrid",
+    "summary": "Design and support OpenText xECM integrations and employee document lifecycle management for SAP SuccessFactors.",
+    "skills": [
+      "OpenText xECM / Content Server",
+      "SAP SuccessFactors",
+      "Business Workspaces / Records Management",
+      "OData / SFAPI / SAP PI-PO or CPI",
+      "XML / XSLT / metadata mapping",
+      "Document generation / retention workflows"
+    ],
+    "detail": "One Senior Consultant opening. Configure xECM document generation, storage, retrieval and archiving, employee file structures, workspace templates, business object types, taxonomy and records classifications. Integrate with Employee Central, Recruiting, Onboarding and Performance & Goals using SuccessFactors APIs and SAP Fiori/UI5 touchpoints. Required experience includes Content Server administration, Business Workspaces, metadata mapping, XML/XSLT, document-generation tools, records retention and integration troubleshooting. Gather requirements, configure and test solutions, support deployment and production incidents, document designs and mentor colleagues. Agile/Scrum and stakeholder communication are requested. Shift is 2-11 p.m.; timezone, eligible office cities, hybrid cadence and engagement terms require confirmation.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261202-04",
+    "title": "SAP HCM & SuccessFactors Senior Consultant",
+    "experience": "5+ years combined SAP HCM and/or SuccessFactors consulting; at least two full-cycle implementations",
+    "location": "Eligible office cities to be confirmed; hybrid",
+    "summary": "Bridge SAP HCM and SuccessFactors across Employee Central, Onboarding, payroll, integration and reporting.",
+    "skills": [
+      "SAP HCM OM / PA / Time / Payroll",
+      "SuccessFactors Employee Central / Onboarding 2.0",
+      "SAP CPI / Integration Center / OData / SFAPI",
+      "Story Reports / People Analytics",
+      "HCM-EC replication / migration",
+      "Configuration / SIT / UAT"
+    ],
+    "detail": "One Senior Consultant opening. Configure OM structures, PA infotypes and actions, time schemas and quotas, payroll schemas and wage types. Implement Employee Central foundation objects, business rules, workflows and MDF; configure Onboarding 2.0 and build integrations using CPI, Integration Center and Compound Employee / SFAPI / OData APIs. Support reporting, HCM-to-EC/ECP integration, data mapping, validation and reconciliation, requirements workshops, testing and release impact assessments. Required qualifications include a relevant bachelor's degree, 5+ years combined consulting experience, at least two full-cycle implementations and hands-on functional knowledge across the stated HCM and SuccessFactors areas. Relevant certifications are strongly preferred. Shift is 2-11 p.m.; timezone, eligible cities, office attendance cadence and engagement terms require confirmation.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261202-05",
+    "title": "SAP SuccessFactors LMS Consultant",
+    "experience": "3-7 years hands-on SAP SuccessFactors Learning Management System",
+    "location": "Eligible office cities to be confirmed; hybrid",
+    "summary": "Implement and support SuccessFactors Learning, administration, compliance tracking, connectors and integrations.",
+    "skills": [
+      "SuccessFactors LMS",
+      "Curricula / programs / learning plans",
+      "Assignment profiles / approval workflows",
+      "LMS Admin / connectors / OData / SFAPI",
+      "RBP / Provisioning / Instance Sync",
+      "Implementation / testing / production support"
+    ],
+    "detail": "One Senior Consultant opening. Configure curricula, programs, item types, catalogs, learning history, certifications, compliance tracking, roles, domains, security groups and organizational structures. Build approval workflows, notifications and assignment profiles; integrate LMS with HR modules and third-party content or HRIS systems. Perform data loads and validation, unit/integration/UAT testing, upgrade impact assessments, incident resolution and documentation. Full lifecycle implementation and LMS configuration, Admin, connectors, OData/SFAPI, Instance Sync, RBP and Provisioning knowledge are requested. Middleware experience, other SuccessFactors modules and LMS certification are preferred. Shift is 2-11 p.m.; timezone, eligible office cities, hybrid cadence and engagement terms require confirmation.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261202-06",
+    "title": "SAP SuccessFactors Performance & Goal Management Consultant",
+    "experience": "Header: 5+ years; detailed JD: 3-7 years; final eligibility to be confirmed",
+    "location": "Eligible office cities to be confirmed; hybrid",
+    "summary": "Lead PMGM configuration, performance cycles, goal plans, calibration and continuous feedback.",
+    "skills": [
+      "SuccessFactors PMGM / current certification",
+      "Performance forms / route maps / goal plans",
+      "SMART goals / OKRs / 360 reviews",
+      "RBP / Admin Center / XML",
+      "Calibration / release validation",
+      "Requirements / testing / deployment"
+    ],
+    "detail": "One Senior Consultant opening. Current SAP SuccessFactors Performance and Goal Management certification is required. Configure forms, goal plans, route maps, rating scales, competencies, workflows, notifications, RBP and target populations. Support annual and mid-year review cycles, SMART goals, OKRs, cascading goals, continuous feedback, 360 reviews and calibration. Lead requirements and designs, testing, integrations, data migration, deployment, production support and release validation; prepare specifications, workbooks and training. A relevant bachelor's degree and strong consulting and stakeholder skills are requested. Two full-cycle PMGM implementations in a senior or lead capacity are preferred. Header experience is 5+ years while the body says 3-7 years; final eligibility must be confirmed. Shift is 2-11 p.m.; timezone, eligible cities, hybrid cadence and engagement terms require confirmation.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261202-07",
+    "title": "Asset Performance Management AMS Support Engineer",
+    "experience": "Relevant experience: 2-5 years; posting title: 3-8 years; final eligibility to be confirmed",
+    "location": "Hyderabad / Bengaluru / Chennai / Pune; hybrid",
+    "summary": "Support an asset performance management application, data monitoring, scheduled jobs and user dashboards.",
+    "skills": [
+      "Asset Performance Management / AMS",
+      "Asset criticality / FMEA",
+      "Asset Strategy Management",
+      "Risk-based / time-based inspections",
+      "Data monitoring / jobs / dashboards",
+      "SAP Plant Maintenance exposure preferred"
+    ],
+    "detail": "One contract-to-hire opening for an individual contributor in a client-facing support role. Support an asset performance management application with knowledge of asset criticality, FMEA, Asset Strategy Management and risk-based / time-based inspection methods. Monitor data, jobs and user dashboards. SAP Plant Maintenance exposure is preferred because of the integration with SAP PM. Two internal virtual interview rounds. Shift: 2-11 p.m. IST. Hybrid attendance is stated as 2-3 office days without a cadence; confirm the attendance schedule. The relevant experience field says 2-5 years while the posting title says 3-8 years; final eligibility requires confirmation. Further engagement terms and any downstream recruiter screening requirements will be coordinated privately.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261202-08",
+    "title": "SAP Controlling Lead",
+    "experience": "Experience requirement to be confirmed",
+    "location": "Location and work arrangement to be confirmed",
+    "summary": "Provide SAP finance and controlling support across accounting, costing and incident resolution.",
+    "skills": [
+      "SAP AP / AR / GL / Asset Accounting",
+      "SAP FSCM",
+      "CO / Profit Center Accounting",
+      "Internal Orders / Product Costing",
+      "COPA / Material Ledger",
+      "Incident / change-request support"
+    ],
+    "detail": "The source requests strong skills across AP, AR, GL, Asset Accounting, FSCM, CO/Profit Center Accounting, Internal Orders, Product Costing, COPA and Material Ledger. Support experience handling incidents and change requests and good communication skills are specifically requested. Years of experience, mandatory implementation history, position count, location, work mode, shift and engagement terms have not been supplied and require confirmation.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261202-09",
+    "title": "SAP EWM Consultant",
+    "experience": "Posting title: 6-9 years; JD: 6+ years hands-on SAP EWM",
+    "location": "Location and work arrangement to be confirmed",
+    "summary": "Lead SAP EWM implementations, advanced warehouse configuration, integrations and production support.",
+    "skills": [
+      "SAP EWM / two full-cycle implementations",
+      "Inbound / outbound / warehouse structures",
+      "RF Framework / Mobile / Fiori",
+      "JIT-JIS / cross-docking / yard / VAS",
+      "S/4HANA / SAP MFS / 3PL integration",
+      "RICEFW specifications / L3 support"
+    ],
+    "detail": "At least two full SAP implementation lifecycles in EWM are explicitly required. Lead blueprint, realization, testing, cutover and post-go-live support. Configure warehouse process types, activity areas, storage types and sections; inbound ASN/GR/deconsolidation/putaway; outbound waves, picking, packing, staging and loading; next-generation JIT/JIS replenishment, cross-docking, yard management, VAS, physical inventory and cycle counting. Support RF Framework, Mobile Data Entry, Fiori and Warehouse Monitor. Integrate with S/4HANA MM/SD/FI/QM/PP/TMS, MFS automation and conveyors, external WMS, 3PLs and carriers via IDoc, RFC and APIs. Write functional specifications, work with ABAP teams on RICEFW and unit testing, and provide L3 support and root-cause analysis. Position count, location, work mode, shift and engagement terms require confirmation.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261202-10",
+    "title": "SAP Enterprise HANA OTC Reporting Lead",
+    "experience": "Experience requirement to be confirmed",
+    "location": "Location and work arrangement to be confirmed",
+    "summary": "Lead Order-to-Cash reporting using Enterprise HANA, SQL scripting and SAP BusinessObjects Web Intelligence.",
+    "skills": [
+      "OTC reporting leadership",
+      "Enterprise HANA / HANA modeling",
+      "HANA SQL scripting",
+      "SAP BOBJ Web Intelligence",
+      "SAP OTC functional knowledge",
+      "Internal / external financial reporting"
+    ],
+    "detail": "The source specifically requests OTC Reporting Lead experience, Enterprise HANA expertise, HANA modeling and SQL scripting, SAP BOBJ Web Intelligence and strong SAP OTC functional knowledge. Support internal and external reporting and ad hoc Business Finance requests, communicate clearly and work directly with business process owners across regions. SAP BW experience in FICO/COPA and HANA Cloud are preferred. Years of experience, position count, location, work mode, shift and engagement terms are not supplied and require confirmation.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261202-11",
+    "title": "SAP BW & Enterprise HANA Technical Consultant",
+    "experience": "Experience requirement to be confirmed",
+    "location": "Location and work arrangement to be confirmed",
+    "summary": "Implement BW and Enterprise HANA reporting solutions using BEx, HANA modeling and Web Intelligence.",
+    "skills": [
+      "SAP BW / Enterprise HANA implementation",
+      "BEx",
+      "HANA modeling",
+      "SAP BOBJ Web Intelligence",
+      "SAP functional understanding",
+      "Communication / collaboration / documentation"
+    ],
+    "detail": "Implementation-project experience in BW and Enterprise HANA is explicitly requested, together with BEx, HANA modeling and SAP BOBJ Web Intelligence expertise, basic SAP functional understanding and strong communication, collaboration and documentation skills. XSA or HANA Cloud experience is preferred. Years of experience, position count, location, work mode, shift and engagement terms have not been supplied and require confirmation.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261202-12",
+    "title": "SAP MM & eSPP Functional Lead",
+    "experience": "8+ years in SAP MM and SPP/eSPP; at least two full-cycle S/4HANA implementations as lead",
+    "location": "Location and work arrangement to be confirmed",
+    "summary": "Lead procurement, inventory and service parts planning architecture, configuration and deployment in SAP S/4HANA.",
+    "skills": [
+      "SAP MM / SPP / eSPP",
+      "P2P / inventory / service parts planning",
+      "S/4HANA solution architecture",
+      "Forecasting / safety stock / deployment",
+      "RICEFW / ABAP and middleware collaboration",
+      "Global delivery / UAT / cutover / hypercare"
+    ],
+    "detail": "Required experience includes 8+ years in SAP MM and SPP/eSPP, at least two full-lifecycle S/4HANA implementations as a lead and leadership of global cross-functional teams and offshore partners. Lead discovery and design workshops, architecture and configuration for procure-to-pay, valuation, goods movements, inventory optimization, service parts forecasting, stock positioning and redistribution. Integrate S/4HANA MM/PP/SD and eSPP with MES, PLM, supplier portals and 3PLs. Configure parts requirements, safety stock, fair-share distribution, deployment and surplus/obsolescence; write RICEFW specifications and guide ABAP and middleware teams. Lead integration testing, UAT, migration, cutover and hypercare, optimize inventory turnover and fill rates, deliver Fiori apps and support S/4HANA upgrades and RISE transformations. Position count, location, work mode, shift and engagement terms require confirmation.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261202-13",
+    "title": "Oracle FCCS AMS Support Consultant",
+    "experience": "Posting title: 4-12 years; detailed JD: minimum 3 years hands-on FCCS/HFM; final eligibility to be confirmed",
+    "location": "Location and work arrangement to be confirmed",
+    "summary": "Support Oracle FCCS consolidation, financial close, integrations, patch testing and enhancement delivery.",
+    "skills": [
+      "Oracle EPM FCCS / HFM",
+      "Financial consolidation / close cycles",
+      "Metadata / data integrations / reconciliation",
+      "AMS incident resolution / root-cause analysis",
+      "Patch testing / security administration",
+      "EPM Automate / Pipeline / OIC preferred"
+    ],
+    "detail": "The detailed JD requests a relevant bachelor's degree and at least three years hands-on Oracle EPM FCCS/HFM experience; the posting title instead states 4-12 years, so final eligibility requires confirmation. Provide daily metadata, consolidation, integration and user support, resolve incidents and perform root-cause analysis. Execute and document monthly patch testing, monitor data movement, administer roles and support close activities, loads and backups. Gather enhancement requirements, write specifications, support consolidation methods, integrations, reporting and automation, maintain documentation and coordinate business and IT stakeholders. Financial consolidation, close-cycle and basic accounting knowledge, cloud financial AMS support experience, data migration/validation/reconciliation and disciplined SLA/KPI tracking are requested. FCCS certification, ticketing tools, automation and IFRS/GAAP understanding are preferred. Position count, work location, mode, shift and engagement terms require confirmation.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261203-01",
+    "title": "Government Data Architect - Migration & Integration",
+    "experience": "10+ years data/database architecture, including 5+ years government, PSU or public-sector programmes",
+    "location": "Delhi; work arrangement to be confirmed",
+    "summary": "Lead large-scale government data migration to PostgreSQL, integration, reconciliation and common data standards.",
+    "skills": [
+      "PostgreSQL architecture / migration / performance",
+      "Government data migration / two end-to-end programmes",
+      "ETL-ELT / APIs / Kafka or RabbitMQ",
+      "Reconciliation / remediation / MDM",
+      "Data standards / governance / security",
+      "Stakeholder leadership / SQL / Python"
+    ],
+    "detail": "Manager-level role. Required qualifications include a B.E./B.Tech, MCA or M.Tech in Computer Science, IT or a related field; 10+ years in database/data architecture with at least five on government/PSU/public-sector programmes; two end-to-end migrations of large mission-critical government systems; and hands-on integration of three or more heterogeneous departmental systems. Demonstrated proprietary-to-open-source migration experience with PostgreSQL as the primary target, reconciliation/remediation at scale, master-data/standards initiatives and senior government stakeholder engagement are requested. Own target architecture, profiling, mappings, ETL/ELT, migration runbooks, mock migrations, cutover/rollback, APIs/events/batch integration, canonical models, auditable remediation and privacy/security controls. Technical scope includes PostgreSQL partitioning/indexing/tuning, PL/pgSQL conversion, CDC/migration tools, HA/replication/backups, SQL/Python, data catalogues/lineage and government cloud/data-centre deployments. Relevant PostgreSQL/TOGAF/CDMP/cloud certifications, DPI programmes and working Hindi or a regional language are preferred. Position count, shift, work mode and engagement terms require confirmation.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261203-02",
+    "title": "Firewall Implementation Engineer",
+    "experience": "Approximately 5+ years hands-on requested; posting title says 3-8 years; final eligibility to be confirmed",
+    "location": "Location and work arrangement to be confirmed",
+    "summary": "Build and migrate enterprise firewall services, application connectivity, VPNs and security policies.",
+    "skills": [
+      "Palo Alto / Cisco FTD / ASA",
+      "Zscaler ZIA / ZPA / ZTB",
+      "Firewall policy / NAT / VPN / HA",
+      "Segmentation / application traffic flows",
+      "Packet captures / connectivity troubleshooting",
+      "Implementation / migration / documentation"
+    ],
+    "detail": "Two openings. Latest calibration calls for about 70-80% firewall focus, supported by enough routing/switching knowledge to identify likely routing issues and collaborate with the relevant specialists. Hands-on implementation and troubleshooting across enterprise firewall/security platforms including Palo Alto, Cisco FTD/ASA and Zscaler ZIA/ZPA/ZTB are requested. Configure policies, network/application objects, NAT, routing, logging, upgrades, rule remediation, site-to-site/B2B and remote VPNs, segmentation and high availability. Troubleshoot traffic across firewalls, proxies, VPNs and networks. Hands-on implementation experience is required for enterprise deployments, greenfield sites, legacy modernization and migrations, application/vendor connectivity and operational handoff. Shared requirements include packet captures and protocol analysis, root-cause troubleshooting, DHCP/DNS, RADIUS/TACACS+, LDAP/Active Directory, network access controls, implementation plans, diagrams, change documentation and clear client communication. Healthcare or comparable regulated-enterprise experience is preferred. The JD describes approximately 5+ years hands-on experience while the posting title says 3-8 years; final eligibility must be confirmed. Location, work mode, shift and engagement terms have not been supplied.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261203-03",
+    "title": "Route & Switch Implementation Engineer",
+    "experience": "Approximately 5+ years hands-on requested; posting title says 3-8 years; final eligibility to be confirmed",
+    "location": "Location and work arrangement to be confirmed",
+    "summary": "Implement enterprise routing, switching and SD-WAN infrastructure for new sites and migrations.",
+    "skills": [
+      "Cisco IOS / IOS-XE / NX-OS",
+      "Catalyst / Nexus",
+      "BGP / EIGRP / OSPF / VXLAN",
+      "VLAN / STP / multilayer switching",
+      "ACI / Catalyst Center / EdgeConnect / NSX",
+      "Deployment / migration / traffic troubleshooting"
+    ],
+    "detail": "One opening. Latest calibration calls for about 70-80% routing/switching focus, with enough firewall and wireless knowledge to communicate with and guide the relevant specialists. Expert Cisco enterprise routing and switching across IOS, IOS-XE, NX-OS, Catalyst and Nexus are requested, with BGP, EIGRP, OSPF, VLAN/trunking, STP, multilayer switching and VXLAN knowledge. Implementation experience with several of Cisco ACI, DNA/Catalyst Center, Aruba EdgeConnect SD-WAN, VMware NSX and Nexus platforms is requested. Troubleshoot routing, switching, SD-WAN, application connectivity, performance and asymmetric traffic. Hands-on implementation experience is required for enterprise deployments, greenfield sites, legacy modernization and migrations, application/vendor connectivity and operational handoff. Shared requirements include packet captures and protocol analysis, root-cause troubleshooting, DHCP/DNS, RADIUS/TACACS+, LDAP/Active Directory, network access controls, implementation plans, diagrams, change documentation and clear client communication. Healthcare or comparable regulated-enterprise experience is preferred. The JD describes approximately 5+ years hands-on experience while the posting title says 3-8 years; final eligibility must be confirmed. Location, work mode, shift and engagement terms have not been supplied.",
+    "published": "3 Dec 2026"
+  },
+  {
+    "id": "I2P-20261203-04",
+    "title": "Wireless Implementation Engineer",
+    "experience": "Approximately 5+ years hands-on requested; posting title says 3-8 years; final eligibility to be confirmed",
+    "location": "Location and work arrangement to be confirmed",
+    "summary": "Design, survey, deploy and optimize enterprise Wi-Fi, roaming, authentication and RF coverage.",
+    "skills": [
+      "IEEE 802.11 / Wi-Fi 6 / 6E",
+      "Ekahau / Sidekick / RF surveys",
+      "Cisco / Meraki / Aruba / Extreme",
+      "WPA2-WPA3 / 802.1X / RADIUS / ISE",
+      "RF capacity / channel planning / roaming",
+      "Wireless designs / heat maps / deployment"
+    ],
+    "detail": "One opening. Latest calibration calls for about 70-80% wireless focus and working knowledge of firewall and routing/switching. Authentication issues including 802.1X and ISE are specifically highlighted. Strong IEEE 802.11, Wi-Fi 6/6E, RF propagation/interference, channel/capacity planning, roaming and high-density design knowledge are requested; Wi-Fi 7 is preferred. Conduct predictive, pre-installation, validation and post-installation surveys using Ekahau/Sidekick or similar tools and spectrum analysis. Implement at least one major enterprise platform such as Cisco Catalyst Wireless, Meraki, Aruba or Extreme. Support WPA2/WPA3, RADIUS/NAC, guest portals, IoT segmentation and authentication; produce heat maps, AP placement plans and handoff documentation. Hands-on implementation experience is required for enterprise deployments, greenfield sites, legacy modernization and migrations, application/vendor connectivity and operational handoff. Shared requirements include packet captures and protocol analysis, root-cause troubleshooting, DHCP/DNS, RADIUS/TACACS+, LDAP/Active Directory, network access controls, implementation plans, diagrams, change documentation and clear client communication. Healthcare or comparable regulated-enterprise experience is preferred. The JD describes approximately 5+ years hands-on experience while the posting title says 3-8 years; final eligibility must be confirmed. Location, work mode, shift and engagement terms have not been supplied.",
+    "published": "3 Dec 2026"
   }
 ];
 
@@ -252,3 +507,5 @@ if(document.getElementById('current-opening-cards')) {
   });
   renderCurrentOpenings();
 }
+
+
